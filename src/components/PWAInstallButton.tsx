@@ -54,7 +54,7 @@ export const PWAInstallButton: React.FC = () => {
               <ol className="mt-4 space-y-2.5 text-sm text-slate-300">
                 <li>1. Toca el botón Compartir en la barra inferior de Safari.</li>
                 <li>2. Desliza hacia abajo y selecciona Añadir a pantalla de inicio.</li>
-                <li>3. Abre SonómetroAV desde tu pantalla de inicio.</li>
+                <li>3. Abre Sonometro desde tu pantalla de inicio.</li>
               </ol>
               <button
                 type="button"

@@ -159,7 +159,7 @@ export function usePersistentNotification() {
 
       if (result === 'granted') {
         setNotificationError(null);
-        await showSystemNotification('Sonómetro AV · Barra Activa', {
+        await showSystemNotification('Sonometro · Barra Activa', {
           body: 'La alerta de color permanecerá activa en tu barra de notificaciones mientras monitoreas.',
           tag: 'av-sonometer-live',
           icon: renderDynamicStatusIconDataUrl('ideal', 65),
@@ -196,7 +196,7 @@ export function usePersistentNotification() {
       const faviconEl = document.getElementById('dynamic-favicon') as HTMLLinkElement | null;
 
       if (!isActive) {
-        document.title = 'Sonómetro AV Auditorio';
+        document.title = 'Sonometro';
         if (faviconEl) {
           faviconEl.type = 'image/svg+xml';
           faviconEl.href = '/icon.svg';
@@ -206,7 +206,7 @@ export function usePersistentNotification() {
 
       const meta = getZoneMeta(zone);
       const colorSymbol = zone === 'ideal' ? '🟢' : zone === 'low' ? '🟠' : '🔴';
-      document.title = `${colorSymbol} ${Math.round(db)} dB · ${meta.shortLabel} | Sonómetro AV`;
+      document.title = `${colorSymbol} ${Math.round(db)} dB · ${meta.shortLabel} | Sonometro`;
 
       if (faviconEl) {
         faviconEl.type = 'image/png';

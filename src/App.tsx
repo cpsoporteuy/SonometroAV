@@ -214,7 +214,7 @@ export default function App() {
             }}
             className="text-sm sm:text-base font-bold tracking-tight text-slate-100 whitespace-nowrap shrink-0"
           >
-            Sonómetro AV
+            Sonometro
           </a>
 
           <nav aria-label="Vistas" className="flex items-center gap-3 sm:gap-5 text-xs sm:text-sm font-medium">

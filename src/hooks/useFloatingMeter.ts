@@ -324,7 +324,7 @@ export function useFloatingMeter() {
           });
 
           pipWin.document.head.innerHTML = `
-            <title>Sonómetro AV</title>
+            <title>Sonometro</title>
             <style>
               * { box-sizing: border-box; margin: 0; padding: 0; }
               body {

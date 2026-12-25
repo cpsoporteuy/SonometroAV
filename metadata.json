@@ -1,5 +1,5 @@
 {
-  "name": "Remix Sonómetro AV Auditorio",
+  "name": "Sonometro",
   "description": "Asistente AV en tiempo real con sonómetro por zonas de color para discurso en auditorio, barra de notificaciones activa, alertas por promedio móvil e historial de ruido.",
   "requestFramePermissions": [
     "microphone"

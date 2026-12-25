@@ -115,7 +115,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
         {/* Modal Header */}
         <div className="flex items-center justify-between border-b border-slate-800 px-5 py-4">
           <h2 id="settings-modal-title" className="text-base font-semibold text-slate-100">
-            Configuración del Sonómetro AV
+            Configuración de Sonometro
           </h2>
           <button
             type="button"
